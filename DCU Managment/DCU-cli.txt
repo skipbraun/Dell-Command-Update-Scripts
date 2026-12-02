@@ -1,0 +1,32 @@
+C:\Program Files\Dell\CommandUpdate>dcu-cli.exe /scan
+dcu-cli /applyUpdates -autoSuspendBitLocker
+dcu-cli /scan -outputLog=C:\Temp\scanOutput.log
+dcu-cli /applyUpdates -catalogLocation=C:\catalog.xml
+dcu-cli /scan -catalogLocation=.\DCRM\Skip_5550.xml
+dcu-cli /configure -importSettings=.\DCRM\\MySettings.xml
+dcu-cli /configure -restoreDefaults
+dcu-cli /configure -biosPassword="Test1234"
+dcu-cli /configure -autoSuspendBitLocker=enable
+dcu-cli /applyUpdates -catalogLocation=C:\catalog.xml
+
+
+
+dcu-cli /configure -driverLibraryLocation=C:\Temp\DriverLibrary.cab
+dcu-cli /configure -catalogLocation=.\DCRM\Skip_5550.xml
+dcu-cli /configure -defaultSourceLocation=disable
+dcu-cli /configure -scheduleManual
+
+
+
+dcu-cli /configure -scheduleAuto
+
+#Grab the cab file and install it
+dcu-cli.exe /driverInstall -driverLibraryLocation=C:\Temp\Precision-5680-2VHR4_Win11_1.0_A05.exe -silent -reboot=disable
+
+dcu-cli.exe /configure -updatetype=bios,driver,firmware,others,application
+
+
+
+https://dl.dell.com/topicspdf/command-update_users-guide_en-us.pdf
+https://techdirect.dell.com/portal/Dashboard.aspx
+
