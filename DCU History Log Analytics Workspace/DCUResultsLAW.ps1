@@ -51,8 +51,8 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
 # ======================== CONFIGURE THESE ========================
-$WorkspaceId = "811101c0-eaff-4bd7-818e-dc5f510b2c5a"                                                      # Your Log Analytics workspace Workspace ID
-$SharedKey   = "vBZxDbvLZSPbo9uZpcgiIWeYW/0Vjw/dPoqoV8bg7DtoAse7HqWIYBwKCebA0v2VUsPITvRiedmZa1/1ARsmeQ=="  # your SecondarySharedKey Key
+$WorkspaceId = "811101c0-XXXX-4bd7-8XXe-dc5f5XXX2c5a"                                                      # Your Log Analytics workspace Workspace ID
+$SharedKey   = "vBZxDbvLZSPbo9uZpcgiIWeXXXXXXXXXXXXXXXXXXXXXAse7HqWIYBwKCebA0v2VUsPITvRiedmZa1/1ARsmeQ=="  # your SecondarySharedKey Key
 $LogType     = "DellDCUWMI"                                                                                # table will be DellDCUWMI_CL
 $Source        = 'C:\ProgramData\Dell\updateservice\temp*'
 $Destination   = 'C:\ProgramData\Dell\UpdateHistory'
