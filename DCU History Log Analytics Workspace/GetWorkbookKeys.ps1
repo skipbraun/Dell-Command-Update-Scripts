@@ -12,7 +12,7 @@
 # and set the name to your Log Analytics Workspace name.
 
 # Examples of the required data points:
-# $WorkspaceId  = "911101c0-eaff-5bd7-919e-dc4f410b2c5a"
+# $WorkspaceId  = "91121212c0-eaff-5bd7-919e-dc4f410b2c5a"
 # $ResourceGroup = "LAW-DCU"
 # $LAWName       = "LogAnalyticsWorkspaces"
 # $SharedKey     = "SecondarySharedKey" returned by this script.
