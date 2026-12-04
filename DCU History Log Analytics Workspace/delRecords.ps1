@@ -5,7 +5,7 @@ Install-Module Az.Accounts -Scope CurrentUser -Force
 Connect-AzAccount
 
 # Select your subscription
-Set-AzContext -Subscription "10c30662-3a85-4f6e-8547-10e683d42463"
+Set-AzContext -Subscription "1121212121-3a85-4f6e-8547-10e683d42463"
 
 # Workspace details
 $resourceGroupName = "law-dcu"
