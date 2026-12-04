@@ -97,12 +97,12 @@ $ErrorActionPreference = 'Stop'
 #   The custom log name sent to Azure. Azure adds the _CL suffix to the
 #   resulting table name.
 
-$WorkspaceId = '811101c0-eaff-4bd7-818e-dc5f510b2c5a'
+$WorkspaceId = '11111111c0-eaff-4bd7-818e-dc5f510b2c5a'
 $LogType = 'DellDCUWMI'
 
 # Read the shared key from an environment variable.
 # The key is intentionally not stored in this script.
-$SharedKey   = "vBZxDbvLZSPbo9uZpcgiIWeYW/0Vjw/dPoqoV8bg7DtoAse7HqWIYBwKCebA0v2VUsPITvRiedmZa1/1ARsmeQ=="
+$SharedKey   = "vBZxDbvLZSPasdfxxxxxxfasddfsadg/dPoqoV8bg7DtoAse7HqWIYBwKCebA0v2VUsPITvRiedmZa1/1ARsmeQ=="
 
 # Dell catalog source and working folders.
 $Source = 'C:\ProgramData\Dell\updateservice\temp*'
